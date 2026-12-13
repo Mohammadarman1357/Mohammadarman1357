@@ -31,19 +31,12 @@
 ## <img src="https://media2.giphy.com/media/65qzUZckzeWG1wugLW/giphy.webp" width="35"><b> ABOUT ME :</b>
 
 - 👋 Hi, I'm **[Mohammad Arman](https://github.com/Mohammadarman1357)**
-
-- 🖥️ I'm currently working with **JavaScript, TypeScript, React.js, Next.js, Vite, Tailwind CSS, HeroUI, and Gravity UI** for frontend development.
-- ⚙️ Exploring modern UI development and animations with **Framer Motion, Motion.dev, GSAP, and Lenis**.
-- 🗄️ Using **Node.js, Express.js, MongoDB, Mongoose, PostgreSQL, MySQL, and SQLite** for backend development and database management.
-- 🔐 Working with **Better Auth, Firebase Authentication, JWT, and Role-Based Access Control (RBAC)** for authentication and security.
-- ☁️ Integrating services like **Firebase, MongoDB Atlas, ImgBB, Stripe, Google APIs, and Cloudflare** into web applications.
-- 🤖 Building AI-powered applications using **Google Gemini API, LLM Integration, AI Agents, and Prompt Engineering**.
-- 📱 Exploring mobile application development with **Kotlin, Android Studio, and Jetpack Compose**.
-- 💻 Using tools like **Git, GitHub, VS Code, Cursor, GitHub Copilot, Claude Code, Google AI Studio, and Postman** in my development workflow.
-- 🎨 Also familiar with **Figma, Adobe Illustrator, Adobe Photoshop, and Pixso** for design and graphics.
-- 🛠️ I'm currently learning and exploring **Artificial Intelligence, Machine Learning, Deep Learning, NumPy, Pandas, and Scikit-learn**.
-- 🎓 Pursuing **B.Sc. in Computer Science & Engineering** at **[Dhaka University of Engineering & Technology (DUET)](https://www.duet.ac.bd/)**.
-- 💬 Ask me about **Full-Stack Development, MERN Stack, Next.js, React.js, REST APIs, Database Management, Authentication, and AI Integration**.
+- 🖥️ I'm a **Full-Stack Developer** building modern, scalable, and user-focused applications.
+- 🎨 Working with **HTML, CSS, JavaScript, TypeScript, React.js, Next.js, Vite, Tailwind CSS, Bootstrap, HeroUI, Gravity UI, Framer Motion, Motion.dev, GSAP, and Lenis** for frontend development.
+- 🗄️ Using **Node.js, Express.js, MongoDB, Mongoose, PostgreSQL, MySQL, SQLite, Firebase, Better Auth, JWT, REST APIs, and Stripe** for backend development.
+- 📱 Exploring **Kotlin and Jetpack Compose** for Android development.
+- 🛠️ Currently learning **AI, Machine Learning, Deep Learning**.
+- 🎓 Pursuing **B.Sc. in Computer Science & Engineering** at **DUET**.
 - 🌐 Explore My Portfolio: **[Mohammad Arman](https://armanwebportfolio.vercel.app/)**
 - 📄 Check Out My **[Resume](https://drive.google.com/file/d/12xh_59O2NgPO9S_bqFRIAVB6cF07ctDh/view?usp=sharing)**
 - 📝 I regularly write articles and share my development journey on **[LinkedIn](https://www.linkedin.com/in/mohammadarman1)**.
@@ -56,7 +49,7 @@
 <p align="left">
   <a href="https://www.linkedin.com/in/mohammadarman1" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn"/></a>
   <a href="https://discord.gg/armanhabib1357" target="_blank"><img src="https://skillicons.dev/icons?i=discord" width="40" height="40" alt="Discord"/></a>
-  <a href="https://www.facebook.com/armanhabib.17" target="_blank"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="40" height="40" alt="Facebook"/></a>
+  <a href="https://www.facebook.com/armanhabib.17" target="blank"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThIyz04CCZjOCom7-O-idPWZf50eipTVE7BXjzdENbaA&s=10" alt="armanhabib" height="40" width="40" /></a>
 </p>
 
 <!--- TECHNOLOGY STACK --->
@@ -67,101 +60,64 @@
 ### Frontend Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,bootstrap&theme=dark" height="40" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite, Bootstrap"/>
-  <img src="https://cdn.simpleicons.org/daisyui/1AD1A5" width="40" height="40" alt="DaisyUI"/>
-  <img src="https://cdn.simpleicons.org/reactrouter/CA4245" width="40" height="40" alt="React Router"/>
-  <img src="https://cdn.simpleicons.org/heroui/FFFFFF" width="40" height="40" alt="HeroUI"/>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="40" height="40" alt="HTML5"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="40" height="40" alt="CSS3"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="40" height="40" alt="JavaScript"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="40" height="40" alt="TypeScript"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="40" height="40" alt="React"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="40" height="40" alt="Next.js"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="40" height="40" alt="Vite"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="40" height="40" alt="Tailwind CSS"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="40" height="40" alt="Bootstrap"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/daisyui/1AD1A5" width="40" height="40" alt="DaisyUI"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/reactrouter/CA4245" width="40" height="40" alt="React Router"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/heroui/FFFFFF" width="40" height="40" alt="HeroUI"/></a>
 </p>
 
-### Backend Development & APIs
+### Backend, Databases & Integrations
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" height="40" alt="Node.js, Express.js"/>
-  <img src="https://cdn.simpleicons.org/jsonwebtokens/FFFFFF" width="40" height="40" alt="JWT"/>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="40" height="40" alt="Node.js"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="40" height="40" alt="Express.js"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="40" height="40" alt="MongoDB"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/mongoose/880000" width="40" height="40" alt="Mongoose"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="40" height="40" alt="PostgreSQL"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="40" height="40" alt="MySQL"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="40" height="40" alt="SQLite"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="40" height="40" alt="Firebase"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" width="40" height="40" alt="Cloudflare"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/jsonwebtokens/FFFFFF" width="40" height="40" alt="JWT"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/stripe/635BFF" width="40" height="40" alt="Stripe"/></a>
 </p>
 
-### Databases & Cloud Services
+### Mobile Development & Animation
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,sqlite,cloudflare&theme=dark" height="40" alt="MongoDB, MySQL, PostgreSQL, Firebase, SQLite, Cloudflare"/>
-  <img src="https://cdn.simpleicons.org/mongoose/880000" width="40" height="40" alt="Mongoose"/>
-</p>
+<p align="left"> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="40" height="40" alt="Kotlin"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="40" height="40" alt="Android Studio"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/jetpackcompose/4285F4" width="40" height="40" alt="Jetpack Compose"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/framer/FFFFFF" width="40" height="40" alt="Framer Motion"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/greensock/88CE02" width="40" height="40" alt="GSAP"/></a> </p>
 
-### Authentication & Payment Integration
+### Programming Languages & AI
 
-<p align="left">
-  <img src="https://cdn.simpleicons.org/firebase/FFCA28" width="40" height="40" alt="Firebase Authentication"/>
-  <img src="https://cdn.simpleicons.org/stripe/635BFF" width="40" height="40" alt="Stripe"/>
-</p>
+<p align="left"> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="40" height="40" alt="Python"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="40" height="40" alt="Java"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=c&theme=dark" width="40" height="40" alt="C"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="40" height="40" alt="C++"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="40" height="40" alt="Google Gemini"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/n8n/EA4B71" width="40" height="40" alt="n8n"/></a> </p>
 
-### Mobile App Development
+### Developer Tools & AI Assistants
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" height="40" alt="Kotlin, Android Studio"/>
-  <img src="https://cdn.simpleicons.org/jetpackcompose/4285F4" width="40" height="40" alt="Jetpack Compose"/>
-</p>
-
-### Animation & Interactive UI
-
-<p align="left">
-  <img src="https://cdn.simpleicons.org/framer/FFFFFF" width="40" height="40" alt="Framer Motion"/>
-  <img src="https://cdn.simpleicons.org/greensock/88CE02" width="40" height="40" alt="GSAP"/>
-</p>
-
-### Artificial Intelligence & AI Integration
-
-<p align="left">
-  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="40" height="40" alt="Google Gemini API"/>
-  <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="40" height="40" alt="n8n"/>
-</p>
-
-### Programming Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp&theme=dark" height="40" alt="Python, Java, C, C++"/>
-</p>
-
-### Developer Tools & IDEs
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify&theme=dark" height="40" alt="Git, GitHub, VS Code, Postman, Vercel, Netlify"/>
-  <img src="https://cdn.simpleicons.org/cursor/FFFFFF" width="40" height="40" alt="Cursor"/>
-  <img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" width="40" height="40" alt="GitHub Copilot"/>
-  <img src="https://cdn.simpleicons.org/anthropic/D97757" width="40" height="40" alt="Claude Code"/>
-</p>
-
-### AI-Powered Development Tools
-
-<p align="left">
-  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="40" height="40" alt="Google AI Studio"/>
-</p>
+<p align="left"> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="40" height="40" alt="Git"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="40" height="40" alt="GitHub"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="40" height="40" alt="VS Code"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="40" height="40" alt="Postman"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="40" height="40" alt="Vercel"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=netlify&theme=dark" width="40" height="40" alt="Netlify"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/cursor/FFFFFF" width="40" height="40" alt="Cursor"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" width="40" height="40" alt="GitHub Copilot"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/anthropic/D97757" width="40" height="40" alt="Claude Code"/></a> </p>
 
 ### Design & Graphics
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=figma,ai,ps&theme=dark" height="40" alt="Figma, Adobe Illustrator, Adobe Photoshop"/>
-</p>
-
-### Additional Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Pixso-7B61FF?style=flat&logoColor=white" height="40" alt="Pixso"/>
-  <img src="https://img.shields.io/badge/ImgBB-1E90FF?style=flat&logoColor=white" height="40" alt="ImgBB"/>
-</p>
-
-### Currently Exploring | AI, Machine Learning & Data Science
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" width="40" height="40" alt="Python"/>
-  <img src="https://cdn.simpleicons.org/numpy/013243" width="40" height="40" alt="NumPy"/>
-  <img src="https://cdn.simpleicons.org/pandas/150458" width="40" height="40" alt="Pandas"/>
-  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="40" height="40" alt="Scikit-learn"/>
-  <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="40" height="40" alt="TensorFlow"/>
-  <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" width="40" height="40" alt="PyTorch"/>
-</p>
+<p align="left"> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="40" height="40" alt="Figma"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=ai&theme=dark" width="40" height="40" alt="Adobe Illustrator"/></a> <a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=ps&theme=dark" width="40" height="40" alt="Adobe Photoshop"/></a> </p>
 
 </div>
 
+<!--- CURRENTLY EXPLORING --->
+ 
+ ### Currently Exploring
+
+<p align="left">
+<a href="https://github.com/Mohammadarman1357"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="40" height="40" alt="Python"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/numpy/013243" width="40" height="40" alt="NumPy"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/pandas/150458" width="40" height="40" alt="Pandas"/></a>
+<a href="https://github.com/Mohammadarman1357"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="40" height="40" alt="Scikit-learn"/></a>
+</p>
 
 <!--- featured project --->
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width ="35"><b> FEATURED PROJECTS : </b>
