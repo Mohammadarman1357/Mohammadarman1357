@@ -30,15 +30,24 @@
 <!--- about --->
 ## <img src="https://media2.giphy.com/media/65qzUZckzeWG1wugLW/giphy.webp" width="35"><b> ABOUT ME :</b>
 
-- 👋 Hi, I’m **[@Mohammad_Arman](https://github.com/Mohammadarman1357)**
-- 🖥️ I’m currently working on **JavaScript, React.js, Next.js** for frontend development.
-- 🗄️ Using **Node.js, Express.js, MongoDB, Mongoose, PostgreSQL and MySQL** for the backend.
-- 🛠️ I’m currently learning **Artificial Intelligence , Machine Learning and Deep Learning**
-- 🎓 Pursuing **BSc in Computer Science & Engineering** at **DUET** 
-- 💬 Ask me about **Full-Stack (React, Next, Node, Express, MongoDB, PostgreSQL)**.
-- 🌐 Explore My Portfolio **[Mohammad_Arman](https://armanwebportfolio.vercel.app/)** and My **[Resume](https://drive.google.com/file/d/12xh_59O2NgPO9S_bqFRIAVB6cF07ctDh/view?usp=sharing)**
-- 📝 I regularly write articles on **[LinkedIn](https://www.linkedin.com/in/mohammadarman1)**
-- 📫 Feel free to reach me out **[Email](armanhabibweb@gmail.com)**
+👋 Hi, I'm **[Mohammad Arman](https://github.com/Mohammadarman1357)**
+
+- 🖥️ I'm a **Full-Stack Developer** working with JavaScript, React.js, Next.js, and modern frontend technologies.
+- 🎨 **Frontend:** HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js, Next.js, Vite, Tailwind CSS, HeroUI, Gravity UI.
+- ⚙️ **Animations & UI:** Framer Motion, Motion.dev, GSAP, Lenis, Responsive Design.
+- 🗄️ **Backend:** Node.js, Express.js, REST APIs, MongoDB, Mongoose, PostgreSQL, MySQL, SQLite.
+- 🔐 **Authentication & Security:** Better Auth, Firebase Authentication, JWT, Role-Based Access Control (RBAC).
+- ☁️ **Cloud & Integrations:** Firebase, MongoDB Atlas, ImgBB, Stripe, Google APIs.
+- 🤖 **AI & AI Integration:** Google Gemini API, AI-powered Applications, LLM Integration, AI Agents, Prompt Engineering.
+- 📱 **Mobile Development:** Kotlin, Android Development, Jetpack Compose.
+- 🛠️ I'm currently learning and exploring **Artificial Intelligence, Machine Learning, and Deep Learning**.
+- 💻 **Developer Tools:** Git, GitHub, VS Code, Cursor, GitHub Copilot, Claude Code, Google AI Studio.
+- 🎓 Pursuing **B.Sc. in Computer Science & Engineering** at **Dhaka University of Engineering & Technology (DUET)**.
+- 💬 Ask me about **Full-Stack Development, MERN Stack, Next.js, REST APIs, Database Management, and AI Integration**.
+- 🌐 Explore My Portfolio: **[Mohammad Arman](https://armanwebportfolio.vercel.app/)**
+- 📄 Check Out My **[Resume](https://drive.google.com/file/d/12xh_59O2NgPO9S_bqFRIAVB6cF07ctDh/view?usp=sharing)**
+- 📝 I regularly write articles and share my journey on **[LinkedIn](https://www.linkedin.com/in/mohammadarman1)**.
+- 📫 Feel free to reach me: **[Email](mailto:armanhabibweb@gmail.com)**
   
 
 <!--- socials --->
