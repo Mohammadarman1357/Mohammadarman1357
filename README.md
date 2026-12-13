@@ -30,141 +30,141 @@
 <!--- about --->
 ## <img src="https://media2.giphy.com/media/65qzUZckzeWG1wugLW/giphy.webp" width="35"><b> ABOUT ME :</b>
 
-👋 Hi, I'm **[Mohammad Arman](https://github.com/Mohammadarman1357)**
+- 👋 Hi, I'm **[Mohammad Arman](https://github.com/Mohammadarman1357)**
 
-- 🖥️ I'm a **Full-Stack Developer** working with JavaScript, React.js, Next.js, and modern frontend technologies.
-- 🎨 **Frontend:** HTML5, CSS3, JavaScript (ES6+), TypeScript, React.js, Next.js, Vite, Tailwind CSS, HeroUI, Gravity UI.
-- ⚙️ **Animations & UI:** Framer Motion, Motion.dev, GSAP, Lenis, Responsive Design.
-- 🗄️ **Backend:** Node.js, Express.js, REST APIs, MongoDB, Mongoose, PostgreSQL, MySQL, SQLite.
-- 🔐 **Authentication & Security:** Better Auth, Firebase Authentication, JWT, Role-Based Access Control (RBAC).
-- ☁️ **Cloud & Integrations:** Firebase, MongoDB Atlas, ImgBB, Stripe, Google APIs.
-- 🤖 **AI & AI Integration:** Google Gemini API, AI-powered Applications, LLM Integration, AI Agents, Prompt Engineering.
-- 📱 **Mobile Development:** Kotlin, Android Development, Jetpack Compose.
-- 🛠️ I'm currently learning and exploring **Artificial Intelligence, Machine Learning, and Deep Learning**.
-- 💻 **Developer Tools:** Git, GitHub, VS Code, Cursor, GitHub Copilot, Claude Code, Google AI Studio.
-- 🎓 Pursuing **B.Sc. in Computer Science & Engineering** at **Dhaka University of Engineering & Technology (DUET)**.
-- 💬 Ask me about **Full-Stack Development, MERN Stack, Next.js, REST APIs, Database Management, and AI Integration**.
+- 🖥️ I'm currently working with **JavaScript, TypeScript, React.js, Next.js, Vite, Tailwind CSS, HeroUI, and Gravity UI** for frontend development.
+- ⚙️ Exploring modern UI development and animations with **Framer Motion, Motion.dev, GSAP, and Lenis**.
+- 🗄️ Using **Node.js, Express.js, MongoDB, Mongoose, PostgreSQL, MySQL, and SQLite** for backend development and database management.
+- 🔐 Working with **Better Auth, Firebase Authentication, JWT, and Role-Based Access Control (RBAC)** for authentication and security.
+- ☁️ Integrating services like **Firebase, MongoDB Atlas, ImgBB, Stripe, Google APIs, and Cloudflare** into web applications.
+- 🤖 Building AI-powered applications using **Google Gemini API, LLM Integration, AI Agents, and Prompt Engineering**.
+- 📱 Exploring mobile application development with **Kotlin, Android Studio, and Jetpack Compose**.
+- 💻 Using tools like **Git, GitHub, VS Code, Cursor, GitHub Copilot, Claude Code, Google AI Studio, and Postman** in my development workflow.
+- 🎨 Also familiar with **Figma, Adobe Illustrator, Adobe Photoshop, and Pixso** for design and graphics.
+- 🛠️ I'm currently learning and exploring **Artificial Intelligence, Machine Learning, Deep Learning, NumPy, Pandas, and Scikit-learn**.
+- 🎓 Pursuing **B.Sc. in Computer Science & Engineering** at **[Dhaka University of Engineering & Technology (DUET)](https://www.duet.ac.bd/)**.
+- 💬 Ask me about **Full-Stack Development, MERN Stack, Next.js, React.js, REST APIs, Database Management, Authentication, and AI Integration**.
 - 🌐 Explore My Portfolio: **[Mohammad Arman](https://armanwebportfolio.vercel.app/)**
 - 📄 Check Out My **[Resume](https://drive.google.com/file/d/12xh_59O2NgPO9S_bqFRIAVB6cF07ctDh/view?usp=sharing)**
-- 📝 I regularly write articles and share my journey on **[LinkedIn](https://www.linkedin.com/in/mohammadarman1)**.
+- 📝 I regularly write articles and share my development journey on **[LinkedIn](https://www.linkedin.com/in/mohammadarman1)**.
 - 📫 Feel free to reach me: **[Email](mailto:armanhabibweb@gmail.com)**
   
 
-<!--- socials --->
-## <img src="https://media2.giphy.com/media/65qzUZckzeWG1wugLW/giphy.webp" width="35"><b> FOLLOW ME ON SOCIALS :</b>
+<!--- SOCIALS --->
+## <img src="https://media2.giphy.com/media/65qzUZckzeWG1wugLW/giphy.webp" width="35" align="center"> <b>FOLLOW ME ON SOCIALS :</b>
 
-<div>
-  <p align="left">
-    <a href="https://www.linkedin.com/in/mohammadarman1" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="30" width="40" /></a>
-    <a href="https://discord.gg/armanhabib1357" target="_blank"><img src="https://skillicons.dev/icons?i=discord" alt="Discord" height="30" width="40" /></a>
-    <a href="https://www.facebook.com/armanhabib.17" target="_blank"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThIyz04CCZjOCom7-O-idPWZf50eipTVE7BXjzdENbaA&s=10" alt="Facebook" height="30" width="40" /></a>
-  </p>
-</div>
+<p align="left">
+  <a href="https://www.linkedin.com/in/mohammadarman1" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn"/></a>
+  <a href="https://discord.gg/armanhabib1357" target="_blank"><img src="https://skillicons.dev/icons?i=discord" width="40" height="40" alt="Discord"/></a>
+  <a href="https://www.facebook.com/armanhabib.17" target="_blank"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="40" height="40" alt="Facebook"/></a>
+</p>
 
-<!--- technology --->
-## <img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width="35"><b> TECHNOLOGY STACK :</b>
+<!--- TECHNOLOGY STACK --->
+## <img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width="35" align="center"> <b>TECHNOLOGY STACK :</b>
 
 <div align="left">
 
-### Frontend
+### Frontend Development
 
-<a href="https://github.com/Mohammadarman1357">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite" />
-</a>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,bootstrap&theme=dark" height="40" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite, Bootstrap"/>
+  <img src="https://cdn.simpleicons.org/daisyui/1AD1A5" width="40" height="40" alt="DaisyUI"/>
+  <img src="https://cdn.simpleicons.org/reactrouter/CA4245" width="40" height="40" alt="React Router"/>
+  <img src="https://cdn.simpleicons.org/heroui/FFFFFF" width="40" height="40" alt="HeroUI"/>
+</p>
 
-<img src="https://img.shields.io/badge/HeroUI-000000?style=flat&logo=heroui&logoColor=white" />
-<img src="https://img.shields.io/badge/Gravity_UI-000000?style=flat" />
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" />
-<img src="https://img.shields.io/badge/DaisyUI-1AD1A5?style=flat&logo=daisyui&logoColor=white" />
-<img src="https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white" />
+### Backend Development & APIs
 
-### Backend & APIs
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" height="40" alt="Node.js, Express.js"/>
+  <img src="https://cdn.simpleicons.org/jsonwebtokens/FFFFFF" width="40" height="40" alt="JWT"/>
+</p>
 
-<a href="https://github.com/Mohammadarman1357">
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express.js" />
-</a>
+### Databases & Cloud Services
 
-<img src="https://img.shields.io/badge/REST_API-009688?style=flat&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Better_Auth-000000?style=flat" />
-<img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" />
-<img src="https://img.shields.io/badge/Role_Based_Access_Control-4B5563?style=flat" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,sqlite,cloudflare&theme=dark" height="40" alt="MongoDB, MySQL, PostgreSQL, Firebase, SQLite, Cloudflare"/>
+  <img src="https://cdn.simpleicons.org/mongoose/880000" width="40" height="40" alt="Mongoose"/>
+</p>
 
-### Databases & Cloud
+### Authentication & Payment Integration
 
-<a href="https://github.com/Mohammadarman1357">
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,sqlite&theme=dark" alt="MongoDB, MySQL, PostgreSQL, Firebase, SQLite" />
-</a>
+<p align="left">
+  <img src="https://cdn.simpleicons.org/firebase/FFCA28" width="40" height="40" alt="Firebase Authentication"/>
+  <img src="https://cdn.simpleicons.org/stripe/635BFF" width="40" height="40" alt="Stripe"/>
+</p>
 
-<img src="https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/ImgBB-1E90FF?style=flat" />
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white" />
+### Mobile App Development
 
-### Authentication & Payment
-
-<img src="https://img.shields.io/badge/Better_Auth-000000?style=flat" />
-<img src="https://img.shields.io/badge/Firebase_Authentication-FFCA28?style=flat&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" />
-<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white" />
-
-### Mobile Development
-
-<a href="https://github.com/Mohammadarman1357">
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" alt="Kotlin, Android Studio" />
-</a>
-
-<img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" height="40" alt="Kotlin, Android Studio"/>
+  <img src="https://cdn.simpleicons.org/jetpackcompose/4285F4" width="40" height="40" alt="Jetpack Compose"/>
+</p>
 
 ### Animation & Interactive UI
 
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat&logo=framer&logoColor=white" />
-<img src="https://img.shields.io/badge/Motion.dev-000000?style=flat" />
-<img src="https://img.shields.io/badge/GSAP-88CE02?style=flat&logo=greensock&logoColor=black" />
-<img src="https://img.shields.io/badge/Lenis_Smooth_Scroll-000000?style=flat" />
+<p align="left">
+  <img src="https://cdn.simpleicons.org/framer/FFFFFF" width="40" height="40" alt="Framer Motion"/>
+  <img src="https://cdn.simpleicons.org/greensock/88CE02" width="40" height="40" alt="GSAP"/>
+</p>
 
 ### Artificial Intelligence & AI Integration
 
-<img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/AI_Integration-412991?style=flat" />
-<img src="https://img.shields.io/badge/LLM_Integration-000000?style=flat" />
-<img src="https://img.shields.io/badge/AI_Agents-2563EB?style=flat" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-0EA5E9?style=flat" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white" />
+<p align="left">
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="40" height="40" alt="Google Gemini API"/>
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="40" height="40" alt="n8n"/>
+</p>
 
 ### Programming Languages
 
-<a href="https://github.com/Mohammadarman1357">
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp,kotlin&theme=dark" alt="JavaScript, TypeScript, Python, Java, C, C++, Kotlin" />
-</a>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp&theme=dark" height="40" alt="Python, Java, C, C++"/>
+</p>
 
 ### Developer Tools & IDEs
 
-<a href="https://github.com/Mohammadarman1357">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify&theme=dark" alt="Git, GitHub, VS Code, Postman, Vercel, Netlify" />
-</a>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify&theme=dark" height="40" alt="Git, GitHub, VS Code, Postman, Vercel, Netlify"/>
+  <img src="https://cdn.simpleicons.org/cursor/FFFFFF" width="40" height="40" alt="Cursor"/>
+  <img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" width="40" height="40" alt="GitHub Copilot"/>
+  <img src="https://cdn.simpleicons.org/anthropic/D97757" width="40" height="40" alt="Claude Code"/>
+</p>
 
-<img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat&logo=githubcopilot&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=flat&logo=googlegemini&logoColor=white" />
+### AI-Powered Development Tools
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="40" height="40" alt="Google AI Studio"/>
+</p>
 
 ### Design & Graphics
 
-<a href="https://github.com/Mohammadarman1357">
-<img src="https://skillicons.dev/icons?i=figma,ai,ps&theme=dark" alt="Figma, Adobe Illustrator, Adobe Photoshop" />
-</a>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=figma,ai,ps&theme=dark" height="40" alt="Figma, Adobe Illustrator, Adobe Photoshop"/>
+</p>
 
-<img src="https://img.shields.io/badge/Pixso-7B61FF?style=flat" />
+### Additional Tools
 
-### Currently Exploring
+<p align="left">
+  <img src="https://img.shields.io/badge/Pixso-7B61FF?style=flat&logoColor=white" height="40" alt="Pixso"/>
+  <img src="https://img.shields.io/badge/ImgBB-1E90FF?style=flat&logoColor=white" height="40" alt="ImgBB"/>
+</p>
 
-<img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=flat" />
-<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat" />
-<img src="https://img.shields.io/badge/Deep_Learning-0A66C2?style=flat" />
+### Currently Exploring | AI, Machine Learning & Data Science
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" width="40" height="40" alt="Python"/>
+  <img src="https://cdn.simpleicons.org/numpy/013243" width="40" height="40" alt="NumPy"/>
+  <img src="https://cdn.simpleicons.org/pandas/150458" width="40" height="40" alt="Pandas"/>
+  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="40" height="40" alt="Scikit-learn"/>
+  <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="40" height="40" alt="TensorFlow"/>
+  <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" width="40" height="40" alt="PyTorch"/>
+</p>
 
 </div>
 
-<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width ="30"><b> FEATURED PROJECTS :</b>
+
+<!--- featured project --->
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width ="35"><b> FEATURED PROJECTS : </b>
 
 <table>
   <tr>
