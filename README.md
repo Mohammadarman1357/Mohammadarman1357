@@ -55,54 +55,116 @@
 
 <div>
   <p align="left">
-    <a href="https://www.linkedin.com/in/mohammadarman1" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="arman" height="30" width="40" /></a>
-    <a href="https://discord.gg/armanhabib1357" target="blank"><img src="https://skillicons.dev/icons?i=discord" alt="armanhabib1357" height="30" width="40" /></a>
-    <a href="https://www.facebook.com/armanhabib.17" target="blank"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThIyz04CCZjOCom7-O-idPWZf50eipTVE7BXjzdENbaA&s=10" alt="armanhabib" height="30" width="40" /></a>
+    <a href="https://www.linkedin.com/in/mohammadarman1" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="30" width="40" /></a>
+    <a href="https://discord.gg/armanhabib1357" target="_blank"><img src="https://skillicons.dev/icons?i=discord" alt="Discord" height="30" width="40" /></a>
+    <a href="https://www.facebook.com/armanhabib.17" target="_blank"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThIyz04CCZjOCom7-O-idPWZf50eipTVE7BXjzdENbaA&s=10" alt="Facebook" height="30" width="40" /></a>
   </p>
 </div>
 
 <!--- technology --->
-##  <img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width ="35"><b> TECHNOLOGY STACK :</b>
+## <img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width="35"><b> TECHNOLOGY STACK :</b>
 
-<div align=""left>
+<div align="left">
 
 ### Frontend
 
 <a href="https://github.com/Mohammadarman1357">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,vite&theme=dark" alt="HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Vite" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite" />
 </a>
 
-### Backend & Databases
-<a href="https://github.com/Mohammadarman1357">
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase&theme=dark" alt="Node.js, Express, MongoDB, MySQL, Firebase" />
-</a>
-
-### Languages & Tools
-
-<a href="https://github.com/Mohammadarman1357">
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,git,github,vscode,vercel,netlify&theme=dark" alt="Python, Java, C, C++, Git, GitHub, VS Code, Vercel, Netlify, Surge" />
-</a>
-
-### Design & Graphics:
-[![Design & Graphics](https://skillicons.dev/icons?i=figma,ai,ps)](https://github.com/Mohammadarman1357)
-
-### Additional Tools & Areas
-
-[![Additional Skills](https://skillicons.dev/icons?i=bootstrap,kotlin,androidstudio,cloudflare,postman&theme=dark)](https://github.com/Mohammadarman1357)
-
-<img src="https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white" />
-<img src="https://img.shields.io/badge/DaisyUI-1AD1A5?style=flat&logo=daisyui&logoColor=white" />
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat&logo=framer&logoColor=white" />
-<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white" />
 <img src="https://img.shields.io/badge/HeroUI-000000?style=flat&logo=heroui&logoColor=white" />
+<img src="https://img.shields.io/badge/Gravity_UI-000000?style=flat" />
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" />
+<img src="https://img.shields.io/badge/DaisyUI-1AD1A5?style=flat&logo=daisyui&logoColor=white" />
+<img src="https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white" />
+
+### Backend & APIs
+
+<a href="https://github.com/Mohammadarman1357">
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express.js" />
+</a>
+
 <img src="https://img.shields.io/badge/REST_API-009688?style=flat&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Better_Auth-000000?style=flat" />
+<img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/Role_Based_Access_Control-4B5563?style=flat" />
+
+### Databases & Cloud
+
+<a href="https://github.com/Mohammadarman1357">
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,sqlite&theme=dark" alt="MongoDB, MySQL, PostgreSQL, Firebase, SQLite" />
+</a>
+
+<img src="https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/ImgBB-1E90FF?style=flat" />
+<img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white" />
+
+### Authentication & Payment
+
+<img src="https://img.shields.io/badge/Better_Auth-000000?style=flat" />
+<img src="https://img.shields.io/badge/Firebase_Authentication-FFCA28?style=flat&logo=firebase&logoColor=black" />
+<img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white" />
+
+### Mobile Development
+
+<a href="https://github.com/Mohammadarman1357">
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio&theme=dark" alt="Kotlin, Android Studio" />
+</a>
+
+<img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white" />
+
+### Animation & Interactive UI
+
+<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat&logo=framer&logoColor=white" />
+<img src="https://img.shields.io/badge/Motion.dev-000000?style=flat" />
+<img src="https://img.shields.io/badge/GSAP-88CE02?style=flat&logo=greensock&logoColor=black" />
+<img src="https://img.shields.io/badge/Lenis_Smooth_Scroll-000000?style=flat" />
+
+### Artificial Intelligence & AI Integration
+
+<img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/AI_Integration-412991?style=flat" />
+<img src="https://img.shields.io/badge/LLM_Integration-000000?style=flat" />
+<img src="https://img.shields.io/badge/AI_Agents-2563EB?style=flat" />
+<img src="https://img.shields.io/badge/Prompt_Engineering-0EA5E9?style=flat" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white" />
+
+### Programming Languages
+
+<a href="https://github.com/Mohammadarman1357">
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp,kotlin&theme=dark" alt="JavaScript, TypeScript, Python, Java, C, C++, Kotlin" />
+</a>
+
+### Developer Tools & IDEs
+
+<a href="https://github.com/Mohammadarman1357">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify&theme=dark" alt="Git, GitHub, VS Code, Postman, Vercel, Netlify" />
+</a>
+
+<img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat&logo=githubcopilot&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=flat&logo=googlegemini&logoColor=white" />
+
+### Design & Graphics
+
+<a href="https://github.com/Mohammadarman1357">
+<img src="https://skillicons.dev/icons?i=figma,ai,ps&theme=dark" alt="Figma, Adobe Illustrator, Adobe Photoshop" />
+</a>
+
 <img src="https://img.shields.io/badge/Pixso-7B61FF?style=flat" />
 
+### Currently Exploring
+
+<img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=flat" />
+<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat" />
+<img src="https://img.shields.io/badge/Deep_Learning-0A66C2?style=flat" />
 
 </div>
 
-##  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width ="30"><b> FEATURED PROJECTS :</b>
+<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width ="30"><b> FEATURED PROJECTS :</b>
 
 <table>
   <tr>
