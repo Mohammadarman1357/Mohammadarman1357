@@ -165,7 +165,7 @@
 
 ## 🛂 GitHub Contributions:
 
-![Snake Grid](https://raw.githubusercontent.com/Mohammadarman1357/Mohammadarman1357/output/github-snake.svg)
+![GitHub Contribution Snake](https://raw.githubusercontent.com/Mohammadarman1357/Mohammadarman1357/output/github-snake.svg)
 
 ## 📈 GitHub Analytics
 
